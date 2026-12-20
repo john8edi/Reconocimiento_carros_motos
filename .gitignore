@@ -1,0 +1,16 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Archivos temporales
+__pycache__/
+*.py[cod]
+
+# Archivos privados
+.env
+.env.*
+
+# Configuración de editores
+.vscode/
+.idea/
